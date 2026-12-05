@@ -4,3 +4,6 @@ docs/_git-drafts/
 # 비밀 값과 도구 산출물
 .env*
 .playwright-mcp/
+
+# 제출용 캡처
+docs/_screenshots/
